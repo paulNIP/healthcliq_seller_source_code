@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "406138555707",
+    "project_id": "healthcliq-a75f8",
+    "storage_bucket": "healthcliq-a75f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406138555707:android:78e93c405eab0a0e91bb1e",
+        "android_client_info": {
+          "package_name": "com.opolos.healthCliqUp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkdOKGzu6GHw3_cMD1uWE6TJK-b_JqGjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406138555707:android:122b297dc54f0d5d91bb1e",
+        "android_client_info": {
+          "package_name": "com.opolos.healthcliq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkdOKGzu6GHw3_cMD1uWE6TJK-b_JqGjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406138555707:android:ab184b888c3927a191bb1e",
+        "android_client_info": {
+          "package_name": "com.opolos.healthcliqUp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkdOKGzu6GHw3_cMD1uWE6TJK-b_JqGjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406138555707:android:e312135e62e8b6cf91bb1e",
+        "android_client_info": {
+          "package_name": "com.opolos.healthcliq_seller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkdOKGzu6GHw3_cMD1uWE6TJK-b_JqGjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
